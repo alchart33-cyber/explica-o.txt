@@ -1,0 +1,7 @@
+Jonathan Manuel Rodríguez Barba/Turma: Engenharia de software /RA:26008105-2
+
+Rhuan Patryck Fogaça Meurer/Turma: Analise e desenvolvimento de sistemas/RA:26004342-2
+
+
+
+Um repositório local é uma cópia completa de um projeto e seu histórico de versões armazenada diretamente no seu computador. Ele permite que você salve alterações (commits) e gerencie o código sem depender da internet. Diferente do repositório em nuvem, serve para o desenvolvimento individual antes de sincronizar o trabalho.Repositório em nuvem é um espaço virtual onde dados, arquivos e projetos são armazenados online. Ele permite acesso remoto, colaboração em tempo real e backup seguro. Muito usado por equipes e desenvolvedores, facilita o compartilhamento, controle de versões e integração com ferramentas digitais, aumentando a produtividade e a organização das informações.
